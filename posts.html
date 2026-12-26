@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CS 320 Database Systems — Posts (Fall 2026)</title>
+  <link rel="stylesheet" href="course.css">
+</head>
+<body>
+<main>
+  <header>
+    <h1>CS 320 Database Systems</h1>
+    <p>Posts · Fall 2026</p>
+  </header>
+
+  <nav aria-label="Course">
+    <a href="syllabus.html">Syllabus</a>
+    <a href="assignments.html">Assignments</a>
+    <a href="exams.html">Exams</a>
+    <a href="projects.html">Projects</a>
+    <a href="posts.html" aria-current="page">Posts</a>
+  </nav>
+
+  <h2>Ask a question</h2>
+  <p>What would you like to go over again? Ask about a lecture, an assignment, an exam or the project. If several people ask about the same topic, we may work through it together in class.</p>
+  <p>Leave out names, student IDs, grades and assignment solutions. Your instructor can share a summary and answer here. Anyone can read published posts.</p>
+  <form method="post" action="https://formsubmit.co/swu@knox.edu" class="card">
+    <input type="hidden" name="_subject" value="[CS 320] Anonymous question">
+    <input type="text" name="_honey" hidden tabindex="-1" autocomplete="off">
+    <fieldset disabled>
+      <legend>Anonymous question</legend>
+      <p class="notice">Submissions are temporarily closed while the instructor verifies the inbox.</p>
+      <label for="topic">Topic</label>
+      <select id="topic" name="Topic">
+        <option>Lecture</option>
+        <option>Assignments</option>
+        <option>Exams</option>
+        <option>Projects</option>
+        <option>Other</option>
+      </select>
+      <label for="question">Your question (up to 2,000 characters)</label>
+      <textarea id="question" name="Question" rows="5" required maxlength="2000"
+        placeholder="For example, when should I use a LEFT JOIN instead of an INNER JOIN?"></textarea>
+      <label><input type="checkbox" name="Discuss in class" value="Yes"> Please go over this in class.</label>
+      <p class="privacy">No name, email or sign-in required. <a href="https://formsubmit.co/">FormSubmit</a> forwards your question to the instructor and may process technical data such as your IP address. You may be asked to complete a CAPTCHA. Check this page or attend class for answers.</p>
+      <button type="submit">Send question</button>
+    </fieldset>
+  </form>
+
+  <h2>Class Q&amp;A</h2>
+  <!-- Replace the empty message with reviewed summaries only. Copy one article per post.
+  <article>
+    <h3>Summarized question</h3>
+    <p><strong>In class</strong> Discussion date or topic.</p>
+    <p><strong>Answer</strong> Instructor's response.</p>
+  </article>
+  -->
+  <p>No answers or class discussion topics have been posted yet.</p>
+</main>
+</body>
+</html>

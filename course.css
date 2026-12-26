@@ -20,9 +20,19 @@ a { color: #1557a0; }
 footer { border-top: 1px solid var(--line); color: var(--muted); margin-top: 34px; padding-top: 16px; font-size: .9rem; }
 @media (max-width: 640px) { main { margin: 0; padding: 24px 18px; } table { display: block; overflow-x: auto; } }
 @media print { body { background: white; } main { box-shadow: none; margin: 0; max-width: none; padding: 0; } }
-nav { display: grid; grid-template-columns: repeat(4, 1fr); gap: 6px; background: var(--pale); padding: 6px; border-radius: 10px; }
+nav { display: grid; grid-template-columns: repeat(5, 1fr); gap: 6px; background: var(--pale); padding: 6px; border-radius: 10px; }
 nav a { text-align: center; padding: 10px 0; font-weight: bold; color: var(--blue); text-decoration: none; border-radius: 6px; }
 nav a:hover { background: #dce7f5; text-decoration: underline; }
 nav a[aria-current] { background: var(--blue); color: white; }
-@media (max-width: 640px) { nav { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 640px) { nav { grid-template-columns: repeat(2, 1fr); } nav a:last-child { grid-column: 1 / -1; } }
 @media print { nav { display: none; } }
+fieldset { margin: 0; padding: 0; border: 0; min-width: 0; }
+legend { font-weight: bold; color: var(--blue); font-size: 1.15rem; }
+label { display: block; margin-top: 12px; }
+textarea, select, button { font: inherit; padding: 8px 12px; border-radius: 6px; }
+textarea, select { display: block; width: 100%; margin-top: 4px; border: 1px solid #8391a4; }
+textarea { resize: vertical; }
+button { background: var(--blue); color: white; border: 0; cursor: pointer; }
+button:disabled { background: var(--muted); cursor: not-allowed; }
+.privacy { font-size: .94rem; color: var(--muted); }
+@media print { form { display: none; } }
