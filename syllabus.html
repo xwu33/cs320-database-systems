@@ -4,30 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>CS 320 Database Management Systems — Course Syllabus (Fall 2026)</title>
-  <style>
-    :root { color-scheme: light; --ink: #202733; --muted: #596579; --line: #d9e0e8; --blue: #173f72; --pale: #f3f6fa; }
-    * { box-sizing: border-box; }
-    body { margin: 0; background: #f5f7fa; color: var(--ink); font: 16px/1.65 Arial, Helvetica, sans-serif; }
-    main { max-width: 960px; margin: 32px auto; padding: 42px 52px; background: white; box-shadow: 0 4px 22px #16233a14; }
-    header { text-align: center; border-bottom: 3px solid var(--blue); padding-bottom: 20px; margin-bottom: 28px; }
-    h1 { color: var(--blue); font-size: clamp(1.7rem, 4vw, 2.4rem); margin: 0 0 5px; }
-    header p { margin: 0; color: var(--muted); font-size: 1.15rem; }
-    h2 { color: var(--blue); font-size: 1.35rem; margin: 32px 0 10px; padding-bottom: 5px; border-bottom: 1px solid var(--line); }
-    h3 { color: #2b405c; margin: 22px 0 6px; }
-    ul { padding-left: 24px; }
-    li { margin: 5px 0; }
-    .notice { background: #fff8e7; border-left: 4px solid #d59620; padding: 12px 16px; color: #594214; }
-    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 18px; }
-    .card { background: var(--pale); padding: 14px 18px; border-radius: 6px; }
-    table { width: 100%; border-collapse: collapse; margin: 12px 0 22px; }
-    th, td { border: 1px solid var(--line); padding: 9px 11px; text-align: left; vertical-align: top; }
-    th { background: var(--pale); color: #263d5a; }
-    .rubric { font-size: .92rem; }
-    a { color: #1557a0; }
-    footer { border-top: 1px solid var(--line); color: var(--muted); margin-top: 34px; padding-top: 16px; font-size: .9rem; }
-    @media (max-width: 640px) { main { margin: 0; padding: 24px 18px; } table { display: block; overflow-x: auto; } }
-    @media print { body { background: white; } main { box-shadow: none; margin: 0; max-width: none; padding: 0; } }
-  </style>
+  <link rel="stylesheet" href="course.css">
 </head>
 <body>
 <main>
@@ -36,7 +13,12 @@
     <p>Course Syllabus · Fall 2026</p>
   </header>
 
-  <p class="notice"><strong>Syllabus:</strong> This page constructs Fall 2026 syllabus. Dates, policies, instructor details, and course requirements are shown below.</p>
+  <nav aria-label="Course">
+    <a href="syllabus.html" aria-current="page">Syllabus</a>
+    <a href="assignments.html">Assignments</a>
+    <a href="exams.html">Exams</a>
+    <a href="projects.html">Projects</a>
+  </nav>
 
   <section>
     <h2>Course Objectives</h2>
@@ -102,7 +84,7 @@
       <li><strong>40%</strong> — Six to eight written and programming assignments</li>
     </ul>
     <p>Students who do not pass all writing assignments will receive a failing grade for the course.</p>
-    <h3>Final Exam Time Slots</h3>
+    <h3 id="final">Final Exam Time Slots</h3>
     <ul>
       <li>10 a.m. section — Wednesday, December 13, 11:30 a.m.–2:00 p.m.</li>
       <li>11 a.m. section — Tuesday, December 12, 8:00–10:30 a.m.</li>
@@ -128,7 +110,7 @@
   </section>
 
   <section>
-    <h2>Policy Regarding Make-ups and Late Assignments</h2>
+    <h2 id="late">Policy Regarding Make-ups and Late Assignments</h2>
     <ul>
       <li>If you miss an assignment or exam, email the instructor as soon as possible to determine the appropriate make-up action. Make arrangements before known absences when possible. Non-valid excuses result in a score of zero for the exam.</li>
       <li>Students receive two individual slip days. Slip days are calendar days; if class does not meet on one of those days, email the assignment to the instructor. For group assignments, each group member loses a slip day when the work is late. Regardless of slip days, late homework is not accepted after graded assignments have been returned to the class.</li>
@@ -157,10 +139,10 @@
   </section>
 
   <section>
-    <h2>Exams, Assignments, and Writing Proficiency</h2>
+    <h2 id="writing">Exams, Assignments, and Writing Proficiency</h2>
     <p>The archived syllabus states that it is almost impossible to pass the course after failing both midterms. It emphasizes that professional work should be neat, readable, coherent, complete, and understandable. Writing proficiency is required to pass the course, regardless of performance on other requirements. Students who do not pass all writing assignments receive a failing grade.</p>
     <p>For the Database Design and Implementation Project, students write a project report describing requirements collection and analysis, the miniworld, schema diagram evolution, and a comparison of initial and final requirements. Students also write papers comparing and recommending current database techniques using journal or industry articles or performance results, and addressing a current topic in databases. The first writing assignment is graded and returned by midterm.</p>
-    <h3>Writing Assignment Rubric</h3>
+    <h3 id="rubric">Writing Assignment Rubric</h3>
     <p>The archived syllabus attributes this rubric to a rubric available at <a href="https://edocs.uis.edu/kmill2/www/dolce/teachAids/FranRubric.html">FranRubric.html</a>.</p>
     <div style="overflow-x:auto">
       <table class="rubric">
@@ -212,4 +194,3 @@
 </main>
 </body>
 </html>
-
