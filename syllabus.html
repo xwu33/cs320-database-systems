@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>CS 320 Database Systems — Course Syllabus (Fall 2026)</title>
+  <title>CS 320 Database Systems — Course Syllabus (Winter 2027)</title>
   <link rel="stylesheet" href="course.css">
 </head>
 <body>
 <main>
   <header>
     <h1>CS 320 Database Systems</h1>
-    <p>Course Syllabus · Fall 2026</p>
+    <p>Course Syllabus · Winter 2027</p>
   </header>
 
   <nav aria-label="Course">
@@ -20,6 +20,69 @@
     <a href="projects.html">Projects</a>
     <a href="posts.html">Posts</a>
   </nav>
+
+  <section id="schedule">
+    <h2>Winter 2027 schedule</h2>
+    <p><strong>Monday, Wednesday and Friday · Period 6 · 2:40–3:50 p.m.</strong> (Galesburg time)</p>
+    <p class="card"><a href="exams.html">Exam 1 · Jan 25</a> &nbsp; / &nbsp; <a href="exams.html">Exam 2 · Feb 19</a> &nbsp; / &nbsp; <a href="exams.html#final">Final · Mar 12</a></p>
+    <p>We will use a campus library as a running example, from the first ER diagram to a working checkout application. Topics are tentative. Send review questions through <a href="posts.html">Posts</a>.</p>
+    <table class="schedule" aria-label="Weekly course plan">
+      <thead><tr><th scope="col">Monday</th><th scope="col">Wednesday</th><th scope="col">Friday</th></tr></thead>
+      <tbody>
+        <tr>
+          <td><time datetime="2027-01-04">Mon, Jan 4</time>Database systems and the DBMS. Identify the data a campus library needs to track.</td>
+          <td><time datetime="2027-01-06">Wed, Jan 6</time>Requirements and business rules. Model books, copies and borrowers as entities.</td>
+          <td><time datetime="2027-01-08">Fri, Jan 8</time>ER diagrams and UML. Choose cardinalities for loans and reservations.</td>
+        </tr>
+        <tr>
+          <td><time datetime="2027-01-11">Mon, Jan 11</time>The relational model. Identify candidate keys and enforce referential integrity.</td>
+          <td><time datetime="2027-01-13">Wed, Jan 13</time>Map ER diagrams to tables. Resolve a many-to-many author–book relationship.</td>
+          <td><time datetime="2027-01-15">Fri, Jan 15</time>MySQL lab. Create the library schema and test constraints with invalid rows.</td>
+        </tr>
+        <tr>
+          <td><time datetime="2027-01-18">Mon, Jan 18</time>SQL basics. Filter and sort overdue loans, including missing return dates.</td>
+          <td><time datetime="2027-01-20">Wed, Jan 20</time>Inner and outer joins. Find borrowers with no loans.</td>
+          <td><time datetime="2027-01-22">Fri, Jan 22</time>Exam 1 review. Turn a new scenario into tables and write a join query.</td>
+        </tr>
+        <tr>
+          <td><time datetime="2027-01-25">Mon, Jan 25</time><strong>Exam 1</strong></td>
+          <td><time datetime="2027-01-27">Wed, Jan 27</time>Aggregation. Count loans by category and filter groups with HAVING.</td>
+          <td><time datetime="2027-01-29">Fri, Jan 29</time>Subqueries and EXISTS. Compare two ways to find unborrowed books.</td>
+        </tr>
+        <tr>
+          <td><time datetime="2027-02-01">Mon, Feb 1</time>INSERT, UPDATE and DELETE. Build a view for available copies.</td>
+          <td><time datetime="2027-02-03">Wed, Feb 3</time>Functional dependencies. Find candidate keys and spot update anomalies.</td>
+          <td><time datetime="2027-02-05">Fri, Feb 5</time>Normalization through 3NF. Split a redundant loan table and verify the join.</td>
+        </tr>
+        <tr>
+          <td><time datetime="2027-02-08">Mon, Feb 8</time>BCNF and lossless decomposition. Check which dependencies are preserved.</td>
+          <td><time datetime="2027-02-10">Wed, Feb 10</time><strong>Day of Dialogue · No class</strong></td>
+          <td><time datetime="2027-02-12">Fri, Feb 12</time>Indexes and query plans. Compare EXPLAIN output before and after indexing.</td>
+        </tr>
+        <tr>
+          <td><time datetime="2027-02-15">Mon, Feb 15</time>Transactions and isolation. Trace two borrowers competing for the last copy.</td>
+          <td><time datetime="2027-02-17">Wed, Feb 17</time>Exam 2 review. Practice SQL, decomposition and transaction scenarios.</td>
+          <td><time datetime="2027-02-19">Fri, Feb 19</time><strong>Exam 2</strong></td>
+        </tr>
+        <tr>
+          <td><time datetime="2027-02-22">Mon, Feb 22</time>Client–server databases. Connect PHP to MySQL and build a book search.</td>
+          <td><time datetime="2027-02-24">Wed, Feb 24</time>Security. Use parameterized queries and restrict privileges by role.</td>
+          <td><time datetime="2027-02-26">Fri, Feb 26</time>Application lab. Test checkout, rollback and duplicate requests.</td>
+        </tr>
+        <tr>
+          <td><time datetime="2027-03-01">Mon, Mar 1</time>NoSQL and object databases. Compare document, object and relational models for a catalog.</td>
+          <td><time datetime="2027-03-03">Wed, Mar 3</time>Data warehouses. Design a star schema and summarize monthly circulation.</td>
+          <td><time datetime="2027-03-05">Fri, Mar 5</time>Design workshop. Test a schema against changing requirements and explain trade-offs.</td>
+        </tr>
+        <tr>
+          <td><time datetime="2027-03-08">Mon, Mar 8</time>Final review. Work through a complete design case and questions from Posts.</td>
+          <td><time datetime="2027-03-10">Wed, Mar 10</time><strong>Reading day · No class</strong></td>
+          <td><time datetime="2027-03-12">Fri, Mar 12</time><strong>Final exam · Time to be confirmed</strong></td>
+        </tr>
+      </tbody>
+    </table>
+    <p>Regular classes end Tuesday, March 9. March 10–11 are reading days. The final exam period is March 12–14. Spring break begins Monday, March 15. See the <a href="https://www.knox.edu/academics/academic-calendar">Knox academic calendar</a>.</p>
+  </section>
 
   <section>
     <h2>Course Objectives</h2>
@@ -81,15 +144,12 @@
     <h2>Grading Policy</h2>
     <ul>
       <li><strong>40%</strong> — Two exams (one sheet of notes allowed)</li>
-      <li><strong>20%</strong> — Final exam programming project</li>
+      <li><strong>20%</strong> — Final programming project</li>
       <li><strong>40%</strong> — Six to eight written and programming assignments</li>
     </ul>
     <p>Students who do not pass all writing assignments will receive a failing grade for the course.</p>
-    <h3 id="final">Final Exam Time Slots</h3>
-    <ul>
-      <li>10 a.m. section — Wednesday, December 13, 11:30 a.m.–2:00 p.m.</li>
-      <li>11 a.m. section — Tuesday, December 12, 8:00–10:30 a.m.</li>
-    </ul>
+    <p class="notice">The grading breakdown for the March 12 exam and the final programming project is pending confirmation.</p>
+  <p id="final"><a href="exams.html">Exam dates and review topics</a></p>
   </section>
 
   <section>

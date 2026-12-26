@@ -39,3 +39,12 @@ input { accent-color: var(--primary); }
 button:disabled { background: var(--muted); cursor: not-allowed; }
 .privacy { font-size: .94rem; color: var(--muted); }
 @media print { form { display: none; } }
+.schedule { table-layout: fixed; }
+.schedule time { display: block; font-weight: bold; color: var(--primary); }
+.schedule tr { break-inside: avoid; }
+@media screen and (max-width: 640px) {
+  .schedule thead { display: none; }
+  .schedule tbody, .schedule tr, .schedule td { display: block; }
+  .schedule tr { margin-bottom: 1rem; }
+  .schedule td + td { border-top: 0; }
+}
