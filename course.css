@@ -15,7 +15,6 @@ li { margin: 5px 0; }
 table { width: 100%; border-collapse: collapse; margin: 12px 0 22px; }
 th, td { border: 1px solid var(--line); padding: 9px 11px; text-align: left; vertical-align: top; }
 th { background: var(--pale); color: var(--primary); }
-.rubric { font-size: .92rem; }
 a { color: #652795; }
 footer { border-top: 1px solid var(--line); color: var(--muted); margin-top: 34px; padding-top: 16px; font-size: .9rem; }
 @media (max-width: 640px) { main { margin: 0; padding: 24px 18px; } table { display: block; overflow-x: auto; } }
